@@ -23,7 +23,7 @@
 
   <ItemGroup>
     <PackageReference Include="TypedRest.SourceGenerator" Version="0.6.1" PrivateAssets="all" />
-    <PackageReference Include="TypedRest.SystemTextJson" Version="1.8.0" />
+    <PackageReference Include="TypedRest.SystemTextJson" Version="1.9.0" />
   </ItemGroup>
 
   <ItemGroup>
